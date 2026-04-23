@@ -37,3 +37,10 @@ npm start
 
 
 Smart Contract (Sepolia): 0xD1A8D43eDE0496d7bDC8D6889c1bAddbc338dFF7
+
+## 📚 References & Documentation
+This project was built from scratch using the following primary resources:
+- OpenZeppelin Contracts (Role-Based Access Control)
+- Hardhat Ethereum Development Environment
+- Ethers.js v6 Library
+- Pinata IPFS Pinning Service
